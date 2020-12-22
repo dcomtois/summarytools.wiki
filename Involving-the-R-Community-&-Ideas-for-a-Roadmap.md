@@ -1,8 +1,8 @@
 Welcome to the **summarytools** wiki! I'll be writing down some ideas here over the next weeks, ideas that I encourage you to discuss in the [Discussions section](https://github.com/dcomtois/summarytools/discussions).
 
-The main goal for now is to make the package more of a collective effort. So the main focus for now is: 
+The main goal for now is to make the package more of a collective effort. The main question for now is: 
 
-# How to make it easier for people to contribute?
+### _How do I/we make it easier for you to contribute?_
 
 I don't think there is an easy answer, and there are several angles from which to tackle this. As I expressed it on Twitter on a few occasions, I know summarytools can be improved. And I can't keep up doing it all by myself. If just a few people join in at first, we can work together in defining a clearer roadmap, which will, in turn, make it easier for even more people to participate. 
 
