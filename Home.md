@@ -46,4 +46,4 @@ The package performs well with small or medium-sized datasets, but when very lar
 
 ### Testing
 
-Adding unit tests is a must. 
+Adding unit tests is a must. Not knowing the extent to which the package will need to be reworked, it not be the best place to start though. But if you have some ideas in that area, please share your thoughts!
