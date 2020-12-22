@@ -15,7 +15,7 @@ Whether we see it through the lenses of design, implementation, project manageme
 ### Documentation
 
 #### Developer's Perspective
-I'll be working on that in the next few weeks, adding pages to this wiki.
+I've started working on this [wiki page](https://github.com/dcomtois/summarytools/wiki/Documentation-(Developer's-Perspective))... More to come soon, but feel free to chip in & discuss!
 
 #### User's Perspective (inline, vignettes)
 Please feel free to add to the existing documentation (inline & vignettes), be it by forking the project on GitHub and creating pull requests (always using the "dev-current" branch pls), or by creating something new (demos that could eventually become vignettes, for instance).
